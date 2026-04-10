@@ -1,0 +1,15 @@
+---
+interface Props {
+  prompt: string;
+  response: string;
+}
+
+const { prompt, response } = Astro.props;
+---
+
+<div class="bg-terminal rounded-xl p-6 font-mono text-sm leading-relaxed shadow-lg">
+  <div class="text-terminal-dim mb-1">you:</div>
+  <div class="text-terminal-text mb-4">{prompt}</div>
+  <div class="text-terminal-dim mb-1">marvin:</div>
+  <div class="text-terminal-text">{response}</div>
+</div>

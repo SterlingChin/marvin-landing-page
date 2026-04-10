@@ -1,0 +1,30 @@
+---
+import Conversation from './Conversation.astro';
+import Testimonial from './Testimonial.astro';
+
+interface Props {
+  icon: string;
+  time: string;
+  label: string;
+  scenario: string;
+  conversation: { prompt: string; response: string };
+  testimonial: { quote: string; attribution: string };
+}
+
+const { icon, time, label, scenario, conversation, testimonial } = Astro.props;
+---
+
+<section class="py-20 px-6">
+  <div class="max-w-2xl mx-auto">
+    <div class="flex items-center gap-3 mb-6">
+      <span class="text-3xl">{icon}</span>
+      <div>
+        <p class="text-xs uppercase tracking-widest text-ink-muted font-display">{time}</p>
+        <h2 class="text-2xl font-display font-semibold text-ink">{label}</h2>
+      </div>
+    </div>
+    <p class="text-lg text-ink-light leading-relaxed mb-8">{scenario}</p>
+    <Conversation prompt={conversation.prompt} response={conversation.response} />
+    <Testimonial quote={testimonial.quote} attribution={testimonial.attribution} />
+  </div>
+</section>

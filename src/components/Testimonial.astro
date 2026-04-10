@@ -1,0 +1,13 @@
+---
+interface Props {
+  quote: string;
+  attribution: string;
+}
+
+const { quote, attribution } = Astro.props;
+---
+
+<blockquote class="border-l-3 border-cyan-dim pl-5 my-6">
+  <p class="text-ink-light italic leading-relaxed">"{quote}"</p>
+  <footer class="text-ink-muted text-sm mt-2">— {attribution}</footer>
+</blockquote>

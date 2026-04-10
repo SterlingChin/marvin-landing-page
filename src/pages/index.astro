@@ -1,6 +1,9 @@
 ---
 import Layout from '../layouts/Layout.astro';
 import Hero from '../components/Hero.astro';
+import SocialProofStrip from '../components/SocialProofStrip.astro';
+import DemoVideo from '../components/DemoVideo.astro';
+import TimeBlock from '../components/TimeBlock.astro';
 import '../styles/global.css';
 import content from '../data/content.json';
 ---
@@ -17,5 +20,21 @@ import content from '../data/content.json';
       ctaPrimary={content.hero.ctaPrimary}
       ctaSecondary={content.hero.ctaSecondary}
     />
+    <SocialProofStrip quotes={content.socialProof} />
+    <DemoVideo
+      src={content.demoVideo.src}
+      poster={content.demoVideo.poster}
+      caption={content.demoVideo.caption}
+    />
+    {content.timeBlocks.map((block) => (
+      <TimeBlock
+        icon={block.icon}
+        time={block.time}
+        label={block.label}
+        scenario={block.scenario}
+        conversation={block.conversation}
+        testimonial={block.testimonial}
+      />
+    ))}
   </main>
 </Layout>
