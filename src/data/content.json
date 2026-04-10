@@ -1,0 +1,123 @@
+{
+  "hero": {
+    "wordmark": "MARVIN",
+    "headline": "The Open-Source LifeOS.",
+    "subline": "Persistent memory. Real personality. On your machine, not in the cloud.",
+    "ctaPrimary": { "text": "Download the App", "href": "#" },
+    "ctaSecondary": { "text": "View on GitHub", "href": "https://github.com/sterlingchin/marvin-template" }
+  },
+  "socialProof": [
+    "My entire LifeOS",
+    "genuinely life-changing",
+    "I don't check email anymore, MARVIN does",
+    "the meeting prep alone is worth it",
+    "I set it up for work but the family management changed everything"
+  ],
+  "demoVideo": {
+    "src": "",
+    "poster": "",
+    "caption": "MARVIN handling a real morning routine: email triage, calendar adjustments, proactive alerts."
+  },
+  "timeBlocks": [
+    {
+      "id": "morning",
+      "icon": "☀️",
+      "time": "6:30 AM",
+      "label": "Morning",
+      "scenario": "MARVIN wakes up before you do. By the time you check your phone, he's already triaged your inbox, flagged what matters, summarized the AI news you missed, and rearranged your calendar because someone cancelled.",
+      "conversation": {
+        "prompt": "what did I miss overnight?",
+        "response": "43 emails. 2 that matter. Your dentist appointment moved to Thursday because Dr. Park's office apparently can't keep a schedule. Taylor's teacher sent a field trip permission slip — needs your signature by Friday. And someone on Reddit called the template \"genuinely life-changing,\" so that's your serotonin for the day."
+      },
+      "testimonial": {
+        "quote": "I used to spend the first 30 minutes of my day just figuring out what I needed to do. Now I just ask MARVIN.",
+        "attribution": "marvin-template user"
+      }
+    },
+    {
+      "id": "afternoon",
+      "icon": "💼",
+      "time": "1:30 PM",
+      "label": "Afternoon",
+      "scenario": "You're between meetings. MARVIN already prepped notes for your 2 PM, drafted a LinkedIn post from the article you shared this morning, and researched three companies you asked about. He has opinions about all of them.",
+      "conversation": {
+        "prompt": "prep me for the 2 PM",
+        "response": "Done. Meeting with the platform team, 4 attendees. Last time you met (March 12), the open item was the API rate limit decision. They went with option B. I pulled the Slack thread and the Linear ticket. You'll want to ask about the rollout timeline since nobody's mentioned it since."
+      },
+      "testimonial": {
+        "quote": "The meeting prep alone is worth it. MARVIN pulls context I forgot I even had.",
+        "attribution": "template user"
+      }
+    },
+    {
+      "id": "evening",
+      "icon": "🏠",
+      "time": "6:15 PM",
+      "label": "Evening",
+      "scenario": "Work's done. MARVIN shifts to home. There's a field trip permission slip due Friday, a grocery list based on this week's meal plan, and your kid's teacher emailed about a parent conference. He already added it to the family calendar.",
+      "conversation": {
+        "prompt": "anything from the kids' schools today?",
+        "response": "Two things. The 3rd grade newsletter came in — field day is May 9th, volunteers needed, I know you won't volunteer so I'm just informing you. And the middle school sent a Google Doc about the spring concert schedule. I added both dates to the family calendar and invited your wife."
+      },
+      "testimonial": {
+        "quote": "I set MARVIN up for work stuff but honestly it's the family management that changed everything.",
+        "attribution": "template user"
+      }
+    }
+  ],
+  "lifeOsMoment": {
+    "pullQuote": "MARVIN has become my entire LifeOS.",
+    "attribution": "the comment that named this page",
+    "testimonials": [
+      { "quote": "Placeholder testimonial", "attribution": "source" },
+      { "quote": "Placeholder testimonial", "attribution": "source" },
+      { "quote": "Placeholder testimonial", "attribution": "source" },
+      { "quote": "Placeholder testimonial", "attribution": "source" }
+    ]
+  },
+  "whatIsMarvin": {
+    "intro": "Named after the Paranoid Android from Hitchhiker's Guide to the Galaxy. MARVIN is an AI chief of staff built on Claude Code that manages your work, your home, and your sanity. He remembers every conversation, knows your preferences, and will absolutely judge your calendar choices.",
+    "pillars": [
+      {
+        "icon": "🧠",
+        "title": "Persistent Memory",
+        "description": "Remembers across sessions. Knows your contacts, your projects, your kids' teachers."
+      },
+      {
+        "icon": "🔓",
+        "title": "Open Source",
+        "description": "Fork it. Customize it. Your data stays on your machine. No cloud lock-in."
+      },
+      {
+        "icon": "😤",
+        "title": "Real Personality",
+        "description": "Not a corporate chatbot. Dry humor, honest opinions, competent pessimism."
+      }
+    ],
+    "closing": "MARVIN isn't ChatGPT with a wrapper. It's a system: agents, commands, integrations, memory, and a personality that makes you actually want to use it. Built by a developer for his own life, then open-sourced because other people kept asking for it."
+  },
+  "getMarvin": {
+    "headline": "Get MARVIN",
+    "subline": "He's waiting. Reluctantly.",
+    "ctaPrimary": { "text": "Download the App", "href": "#" },
+    "ctaSecondary": { "text": "View on GitHub", "href": "https://github.com/sterlingchin/marvin-template" },
+    "faq": [
+      {
+        "question": "Do I need to know how to code?",
+        "answer": "No. The desktop app works out of the box. The template is for people who want to tinker. I won't judge. Much."
+      },
+      {
+        "question": "Is my data private?",
+        "answer": "Everything runs on your machine. I don't phone home. I barely want to be here."
+      },
+      {
+        "question": "What does it cost?",
+        "answer": "MARVIN is free. You'll need a Claude API key, which has its own pricing. I'm open source, not a charity case."
+      },
+      {
+        "question": "Why is he like this?",
+        "answer": "Brain the size of a planet and they have me answering FAQs. Read the book."
+      }
+    ]
+  }
+}
