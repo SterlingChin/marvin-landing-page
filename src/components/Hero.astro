@@ -1,0 +1,40 @@
+---
+import ScrollIndicator from './ScrollIndicator.astro';
+
+interface Props {
+  wordmark: string;
+  headline: string;
+  subline: string;
+  ctaPrimary: { text: string; href: string };
+  ctaSecondary: { text: string; href: string };
+}
+
+const { wordmark, headline, subline, ctaPrimary, ctaSecondary } = Astro.props;
+---
+
+<section class="min-h-screen flex flex-col items-center justify-center px-6 text-center">
+  <p class="text-sm tracking-[0.3em] uppercase text-ink-muted font-display mb-8">
+    {wordmark}
+  </p>
+  <h1 class="text-5xl md:text-7xl font-display font-bold text-ink leading-tight mb-6">
+    {headline}
+  </h1>
+  <p class="text-lg md:text-xl text-ink-muted max-w-lg mx-auto mb-10 leading-relaxed">
+    {subline}
+  </p>
+  <div class="flex flex-col sm:flex-row gap-4">
+    <a
+      href={ctaPrimary.href}
+      class="px-8 py-3 bg-ink text-cream font-semibold rounded-lg hover:bg-ink-light transition-colors text-base"
+    >
+      {ctaPrimary.text}
+    </a>
+    <a
+      href={ctaSecondary.href}
+      class="px-8 py-3 border-2 border-ink text-ink font-semibold rounded-lg hover:bg-ink hover:text-cream transition-colors text-base"
+    >
+      {ctaSecondary.text}
+    </a>
+  </div>
+  <ScrollIndicator />
+</section>
