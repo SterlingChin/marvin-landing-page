@@ -1,0 +1,26 @@
+---
+interface Props {
+  pullQuote: string;
+  attribution: string;
+  testimonials: { quote: string; attribution: string }[];
+}
+
+const { pullQuote, attribution, testimonials } = Astro.props;
+---
+
+<section class="py-24 px-6 bg-cream-dark">
+  <div class="max-w-3xl mx-auto text-center mb-16">
+    <blockquote class="text-3xl md:text-4xl font-display font-light italic text-ink leading-snug mb-4">
+      "{pullQuote}"
+    </blockquote>
+    <p class="text-ink-muted text-sm">— {attribution}</p>
+  </div>
+  <div class="max-w-3xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-6">
+    {testimonials.map((t) => (
+      <div class="bg-cream rounded-lg p-6 shadow-sm">
+        <p class="text-ink-light italic leading-relaxed mb-3">"{t.quote}"</p>
+        <p class="text-ink-muted text-sm">— {t.attribution}</p>
+      </div>
+    ))}
+  </div>
+</section>
