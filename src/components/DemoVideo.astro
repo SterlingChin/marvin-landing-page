@@ -1,0 +1,37 @@
+---
+interface Props {
+  src: string;
+  poster: string;
+  caption: string;
+}
+
+const { src, poster, caption } = Astro.props;
+const hasVideo = src && src.length > 0;
+---
+
+<section class="py-20 px-6">
+  <div class="max-w-4xl mx-auto">
+    {hasVideo ? (
+      <div class="rounded-xl overflow-hidden shadow-2xl bg-terminal">
+        <video
+          src={src}
+          poster={poster}
+          controls
+          muted
+          playsinline
+          class="w-full"
+        >
+          <track kind="captions" />
+        </video>
+      </div>
+    ) : (
+      <div class="rounded-xl overflow-hidden shadow-2xl bg-terminal flex items-center justify-center aspect-video">
+        <div class="text-center px-8">
+          <p class="text-terminal-text text-lg font-mono mb-2">▶ Demo video coming soon</p>
+          <p class="text-terminal-dim text-sm">{caption}</p>
+        </div>
+      </div>
+    )}
+    <p class="text-center text-ink-muted text-sm mt-4">{caption}</p>
+  </div>
+</section>
