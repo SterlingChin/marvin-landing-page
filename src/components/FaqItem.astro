@@ -1,0 +1,16 @@
+---
+interface Props {
+  question: string;
+  answer: string;
+}
+
+const { question, answer } = Astro.props;
+---
+
+<details class="group border-b border-cream-darker py-5">
+  <summary class="flex justify-between items-center cursor-pointer list-none font-semibold text-ink hover:text-ink-light transition-colors">
+    {question}
+    <span class="text-ink-muted group-open:rotate-45 transition-transform text-xl">+</span>
+  </summary>
+  <p class="mt-3 text-ink-muted leading-relaxed">{answer}</p>
+</details>

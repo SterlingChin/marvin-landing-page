@@ -1,0 +1,46 @@
+---
+import FaqItem from './FaqItem.astro';
+
+interface Props {
+  headline: string;
+  subline: string;
+  ctaPrimary: { text: string; href: string };
+  ctaSecondary: { text: string; href: string };
+  faq: { question: string; answer: string }[];
+}
+
+const { headline, subline, ctaPrimary, ctaSecondary, faq } = Astro.props;
+---
+
+<section class="py-24 px-6 bg-cream-dark">
+  <div class="max-w-2xl mx-auto text-center mb-12">
+    <h2 class="text-3xl font-display font-bold text-ink mb-3">{headline}</h2>
+    <p class="text-ink-muted italic mb-8">{subline}</p>
+    <div class="flex flex-col sm:flex-row gap-4 justify-center">
+      <a
+        href={ctaPrimary.href}
+        class="px-8 py-3 bg-ink text-cream font-semibold rounded-lg hover:bg-ink-light transition-colors text-base"
+      >
+        {ctaPrimary.text}
+      </a>
+      <a
+        href={ctaSecondary.href}
+        class="px-8 py-3 border-2 border-ink text-ink font-semibold rounded-lg hover:bg-ink hover:text-cream transition-colors text-base"
+      >
+        {ctaSecondary.text}
+      </a>
+    </div>
+  </div>
+  <div class="max-w-xl mx-auto">
+    <p class="text-xs uppercase tracking-widest text-ink-muted font-display mb-6">FAQ (answered by MARVIN)</p>
+    {faq.map((item) => (
+      <FaqItem question={item.question} answer={item.answer} />
+    ))}
+  </div>
+</section>
+
+<footer class="py-8 px-6 text-center">
+  <p class="text-ink-muted text-sm">
+    Built by <a href="https://sterlingchin.com" class="underline hover:text-ink transition-colors">Sterling Chin</a>. Open source on <a href={ctaSecondary.href} class="underline hover:text-ink transition-colors">GitHub</a>.
+  </p>
+</footer>

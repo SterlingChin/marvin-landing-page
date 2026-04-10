@@ -4,6 +4,9 @@ import Hero from '../components/Hero.astro';
 import SocialProofStrip from '../components/SocialProofStrip.astro';
 import DemoVideo from '../components/DemoVideo.astro';
 import TimeBlock from '../components/TimeBlock.astro';
+import LifeOSMoment from '../components/LifeOSMoment.astro';
+import WhatIsMarvin from '../components/WhatIsMarvin.astro';
+import GetMarvin from '../components/GetMarvin.astro';
 import '../styles/global.css';
 import content from '../data/content.json';
 ---
@@ -36,5 +39,22 @@ import content from '../data/content.json';
         testimonial={block.testimonial}
       />
     ))}
+    <LifeOSMoment
+      pullQuote={content.lifeOsMoment.pullQuote}
+      attribution={content.lifeOsMoment.attribution}
+      testimonials={content.lifeOsMoment.testimonials}
+    />
+    <WhatIsMarvin
+      intro={content.whatIsMarvin.intro}
+      pillars={content.whatIsMarvin.pillars}
+      closing={content.whatIsMarvin.closing}
+    />
+    <GetMarvin
+      headline={content.getMarvin.headline}
+      subline={content.getMarvin.subline}
+      ctaPrimary={content.getMarvin.ctaPrimary}
+      ctaSecondary={content.getMarvin.ctaSecondary}
+      faq={content.getMarvin.faq}
+    />
   </main>
 </Layout>
