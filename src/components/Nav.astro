@@ -1,0 +1,44 @@
+---
+interface Props {
+  logoSrc: string;
+}
+
+const { logoSrc } = Astro.props;
+---
+
+<nav id="site-nav" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 -translate-y-full">
+  <div class="max-w-5xl mx-auto px-6 py-4 flex items-center justify-between">
+    <a href="/" class="flex items-center gap-2">
+      <img src={logoSrc} alt="MARVIN" class="h-8 w-8 rounded" />
+      <span class="font-display font-semibold text-ink text-sm tracking-wider">MARVIN</span>
+    </a>
+    <a
+      href="#"
+      class="px-5 py-2 bg-ink text-cream text-sm font-semibold rounded-lg hover:bg-ink-light transition-colors"
+    >
+      Download
+    </a>
+  </div>
+</nav>
+
+<script>
+  const nav = document.getElementById('site-nav');
+  if (nav) {
+    const threshold = window.innerHeight * 0.8;
+    let visible = false;
+
+    const update = () => {
+      const shouldShow = window.scrollY > threshold;
+      if (shouldShow !== visible) {
+        visible = shouldShow;
+        nav.classList.toggle('-translate-y-full', !visible);
+        nav.classList.toggle('translate-y-0', visible);
+        nav.classList.toggle('bg-cream/95', visible);
+        nav.classList.toggle('backdrop-blur-sm', visible);
+        nav.classList.toggle('shadow-sm', visible);
+      }
+    };
+
+    window.addEventListener('scroll', update, { passive: true });
+  }
+</script>
